@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body{
+    font-family: "Roboto", sans-serif;
+ 
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+img{
+    width: 100px;
+    height: 100px;
+}
+#Tous{
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-items: center;
+padding: 7rem;
+background: #ddd;
+}
+#Tous h2{
+    font-size: 32px;
+    margin-top: 15px;
+}
+.border{
+    height: 3px;
+    width: 120px;
+  background: red;
+  margin: 10px;
+}
+#Tous .row{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+}
+#Tous .row .col{
+    margin: 10px 1rem;
+    background: #fff;
+    padding: 50px 20px;
+    border-radius: 50px;
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+
+}
+#Tous .row .col img{
+    border-radius: 50%;
+    box-shadow: 5px 5px 5px rgba(0,0,0,0.5);
+    margin-bottom: 15px;
+}
+#Tous .row .col h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+    color: #d0ca23;
+}
+#Tous .row .col i{
+    color: red;
+    margin: 12px O;
+}
+#Tous .row .col p{
+    font-weight: 300;
+    font-size: 14px;
+    margin: 10px 0;
+}
+@media(max-width: 900px) {
+.row {
+        flex-direction: column;
+        margin: 10px 3rem;
+    }
+ .col{
+    margin: 10px 3rem;
+ }
+}
+@media(max-width: 600px) {
+#Tous{
+    padding: 3rem;
+    
+}
+}
